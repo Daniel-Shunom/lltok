@@ -1,0 +1,7 @@
+*.beam
+*.ez
+/build
+erl_crash.dump
+/benchmark/data/
+/benchmark/results/
+__pycache__/
