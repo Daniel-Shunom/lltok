@@ -1,7 +1,10 @@
 *.beam
 *.ez
 /build
+/native/
+/priv/decoder_native.*
 erl_crash.dump
 /benchmark/data/
 /benchmark/results/
+/benchmark/.deps/
 __pycache__/

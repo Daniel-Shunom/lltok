@@ -3,6 +3,9 @@
 A small word-based BPE trainer and decoder written in Gleam.
 It preserves whitespace and keeps merges within words.
 
+On `main`, `gleam run` runs the `DECL.txt` demo using the Gleam trainer and
+decoder. Only the standard Gleam/Erlang toolchain is needed to run it.
+
 Run the example or tests:
 
 ```powershell
