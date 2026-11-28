@@ -10,4 +10,7 @@ gleam test
 
 Enable the formatter hook: `git config --local core.hooksPath .githooks`.
 
-[Benchmarks](benchmark/README.md)
+[Benchmarks](benchmark/README.md) 
+Though tbh this bit was mostly written by AI, 
+but for my intentions and purposes, that's perfectly
+valid in my opinion.
