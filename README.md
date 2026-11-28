@@ -8,4 +8,6 @@ gleam run
 gleam test
 ```
 
+Enable the formatter hook: `git config --local core.hooksPath .githooks`.
+
 [Benchmarks](benchmark/README.md)

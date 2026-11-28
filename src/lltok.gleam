@@ -20,5 +20,4 @@ pub fn main() -> Nil {
 
   printer.bpedata_to_str(data)
   |> io.println()
-
 }

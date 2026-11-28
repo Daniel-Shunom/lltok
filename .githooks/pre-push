@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+
+cd "$(git rev-parse --show-toplevel)"
+
+if gleam format --check src test; then
+    exit 0
+fi
+
+gleam format src test
+printf '%s\n' 'Gleam files were formatted. Commit the changes and push again.' >&2
+exit 1
